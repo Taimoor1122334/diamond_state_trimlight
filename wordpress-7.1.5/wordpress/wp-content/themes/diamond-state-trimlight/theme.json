@@ -1,0 +1,69 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "useRootPaddingAwareAlignments": true,
+    "layout": {
+      "contentSize": "1152px",
+      "wideSize": "1152px"
+    },
+    "spacing": {
+      "blockGap": true,
+      "margin": true,
+      "padding": true,
+      "units": ["px", "%", "rem", "vw"]
+    },
+    "color": {
+      "palette": [
+        { "slug": "ink", "color": "#1a1a1a", "name": "Ink" },
+        { "slug": "sand", "color": "#f4f6f5", "name": "Sand" },
+        { "slug": "brand", "color": "#38b157", "name": "Brand" },
+        { "slug": "night", "color": "#102018", "name": "Night" },
+        { "slug": "white", "color": "#ffffff", "name": "White" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "Roboto, \"Segoe UI\", sans-serif",
+          "slug": "roboto",
+          "name": "Roboto"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#ffffff",
+      "text": "#1a1a1a"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--roboto)",
+      "fontSize": "16px",
+      "lineHeight": "1.625"
+    },
+    "spacing": {
+      "blockGap": "0",
+      "padding": {
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0"
+      }
+    },
+    "elements": {
+      "link": {
+        "color": { "text": "#1a1a1a" },
+        "typography": { "textDecoration": "none" },
+        ":hover": {
+          "color": { "text": "#38b157" }
+        }
+      }
+    }
+  },
+  "templateParts": [
+    { "name": "header", "title": "Header", "area": "header" },
+    { "name": "footer", "title": "Footer", "area": "footer" }
+  ]
+}
